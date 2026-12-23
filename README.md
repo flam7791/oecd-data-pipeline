@@ -2,16 +2,15 @@
 
 [![CI](https://github.com/flam7791/oecd-data-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/flam7791/oecd-data-pipeline/actions/workflows/tests.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
-A small, auditable pipeline that pulls headline indicators from the
-[OECD Data Explorer](https://data-explorer.oecd.org/) API, cleans them with
-Python, has **Microsoft 365 Copilot** write a plain-English note for each
-country, and then **checks every note with Python before accepting it**.
+**Code computes the figures, AI writes the note, code checks every word of it.**
 
-It shows one pattern: use code for the parts that can be written as rules,
-use an AI assistant only where reading and wording are needed, and never
-let the AI output through unchecked.
+**The problem.** AI writes a fluent paragraph about economic data and gets one number wrong. Someone then has to check all of them.
 
-> Independent project. Not affiliated with or endorsed by the OECD.
+![Two small models on a laptop: 7 of 9 and 5 of 9 notes accepted, the rest sent to a person](docs/img/result.png)
+
+**The result.** Public indicators are cleaned by code, an assistant writes a note per country, and a validator accepts or rejects each one. Two small models had 7 and 5 of 9 notes accepted, and nothing wrong got through.
+
+> Independent project on public data. Not affiliated with or endorsed by the OECD.
 
 > **Part of a portfolio.** Implements pattern [P3][aief-p3] of the [AI engineering framework][aief],
 > at its *Build* stage. [All repositories][aief-all].
